@@ -1,0 +1,11 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(Get-ChildItem -Path \"C:\\\\Users\\\\Amandha.watanabe\\\\projetos\\\\Shortzapp-11\" -Recurse -Force)",
+      "Bash(Select-Object FullName)",
+      "Bash(grep -n \"/\\\\*\\\\|\\\\/\\\\/\" \"C:\\\\Users\\\\Amandha.watanabe\\\\projetos\\\\Shortzapp-11/app.js\")",
+      "PowerShell(mysql -u root -p123 -e \"SELECT 1;\" 2>&1)",
+      "PowerShell(mysql -u root -e \"SELECT 1;\" 2>&1)"
+    ]
+  }
+}

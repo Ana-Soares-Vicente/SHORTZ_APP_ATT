@@ -1,0 +1,15 @@
+const likeService = require("./likeService");
+
+exports.toggleLike = async (req, res) => {
+  const { videoId } = req.params;
+  const userId = req.session.user.id;
+  const result = await likeService.toggleLike(userId, videoId);
+  res.status(result.liked ? 201 : 200).json(result);
+};
+
+exports.checkLikeStatus = async (req, res) => {
+  const { videoId } = req.params;
+  const userId = req.session.user.id;
+  const liked = await likeService.checkLikeStatus(userId, videoId);
+  res.status(200).json({ liked });
+};
